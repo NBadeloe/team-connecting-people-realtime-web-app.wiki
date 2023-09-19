@@ -1,4 +1,7 @@
-Integreren
+# Integreren
+Het intergreren is helaas niet gelukt
+![image](https://github.com/NBadeloe/team-connecting-people-realtime-web-app/assets/48018083/e5818ca6-30b8-42ec-b3fe-4cf361b01c56)
+
 
 In de integratiefase voer je de aanpassingen door zodat iedereen ze kan zien en er op verder kan bouwen.
 
