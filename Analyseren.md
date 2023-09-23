@@ -7,13 +7,9 @@ Wij hebben een real-time user-story afgestemd op onze ideeën en vervolgens meer
 
 [Als gebruiker wil ik samen met andere gebruikers een virtueel plantje verzorgen zodat deze groeit en bloeit.#2](https://github.com/TessaViergever/team-connecting-people-realtime-web-app/issues/2)
 
-Mijn gekozen userstory is 
-
-[Als gebruiker wil ik een pop-up zien verschijnen om de informatie over de werking van de interactie te kunnen lezen#3](https://github.com/TessaViergever/team-connecting-people-realtime-web-app/issues/3)
+Mijn gekozen userstory is [Als gebruiker wil ik een pop-up zien verschijnen om de informatie over de werking van de interactie te kunnen lezen#3](https://github.com/TessaViergever/team-connecting-people-realtime-web-app/issues/3)
 
 #### Sub User Stories
-
-[Als gebruiker wil ik een pop-up zien verschijnen om de informatie over de werking van de interactie te kunnen lezen#3](https://github.com/TessaViergever/team-connecting-people-realtime-web-app/issues/3)
 
 [Als gebruiker wil ik een initiële illustratie van een plantje worden weergegeven (fase 1). (Plant illustratie - Lottiefiles)#4](https://github.com/TessaViergever/team-connecting-people-realtime-web-app/issues/4)
 
