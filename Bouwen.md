@@ -1,4 +1,49 @@
-# Bouwfase - Realtime Interactie met Socket.IO.  
+# Bouwfase - Realtime Interactie met Socket.IO. 
+
+## Pop up
+HTML:
+``` html 
+   <section>
+            <section class="info-pop" id="info-pop">
+                
+                <h1>Werk samen om een virtueel plantje te laten groeien</h1>
+               
+                <p> 
+                    Groei jou plantje door het water en zon te te geven.<br>
+                    Gebruik de groene knop hier onder om je plantje te laten groeien
+                </p>
+           
+                    <h3 class="close" onclick="closeModal()">Got it!</h3>
+                
+            </section>
+``` 
+
+```js 
+//INFO POP
+
+//spreek de section aan en sla het op als een variable
+var modal = document.querySelector('.info-pop');
+//spreek de button aan en sla het op als een variable
+var btn = document.getElementsByClassName("close")
+// haal pot top en pot op en sla dit op in een object.
+var potTop = document.querySelector('.pot-top')
+var pot = document.querySelector('.pot')
+
+//TODO kijk of display meer via css kan(maak issue)
+// als er op kruisje wordt gedrukt dan sluit de modal en is het potje weer in beeld
+function closeModal(){
+  modal.style.display = "none"
+  pot.style.display ="block"
+  potTop.style.display ="block"
+}
+//als de modal open hide de planten pot
+if(document.querySelector(".info-pop").style.display != "none") {
+ 
+  pot.style.display = "none"
+  potTop.style.display = "none"
+}
+
+```
 
 📅 25-05-2023
 
