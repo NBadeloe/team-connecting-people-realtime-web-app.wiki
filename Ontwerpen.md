@@ -1,18 +1,15 @@
 # Ontwerpen
 In de ontwerpfase hebben we ontwerpbeslissingen gemaakt en onderzoek gedaan naar hoe we ons ontwerp kunnen bouwen. 
-
-- [x] Kies onderbouwd, een van de ideeën en maak daar een ontwerp voor (M,N,T)
-- [x] Begin met het schetsen van wireframes, check die bij medestudenten en docenten en verbeter ze met de nieuwe inzichten. (M+T)
-- [x] Werk jouw wireframes uit in Figma en link ze aan elkaar zodat een digitale wireflow ontstaat.
-- [ ] Maak de schematische weergave van de state van jouw applicatie in een activity diagram (N: eerste opzet Figma)
-
-
-
 **Nandita:**
 
 Dit is mijn design voor de empty state/ instructie. Om te voorkomen dat de gebruiker niet weeet wat de icons doen heb ik er voor gekozen om de icons en hun functies uit te leggen. Het design is voor nu nog een pop up maar kan ook als basis zodat de empty state en insructie gecombineerd worden.
 
 ![image](https://github.com/TessaViergever/team-connecting-people-realtime-web-app/assets/48018083/3bb8c358-bb1b-4643-a4bb-f1d249b294da)
+
+Na aanleiding van de basis schets heb ik voor de pop up een ui stack schets op figma gemaakt
+
+![image](https://github.com/NBadeloe/team-connecting-people-realtime-web-app/assets/48018083/5eb8d7e0-7b96-4c08-bfb2-fb23c2ce5a6a)
+
 
 ### Doel opdracht (team)
 
@@ -31,18 +28,6 @@ opdracht die je uitvoert voor een opdrachtgever**
 - [X]  **2. Voeg aan de wireflow een swimlane toe voor de control flow
 - [X]  **3.Schrijf pseudo code voor de HTML, CSS en JavaScript (client)
 - [ ]  **4.Documenteer de Activity Diagram in de ontwerpfase van de DLC
-
-### Werkwijze
-
-Met het team hebben we een wireflow van de real-time user story geschetst. We hebben de verschillende states geschetst die we aan de gebruiker willen tonen en nagedacht over hoe we dit kunnen bouwen. 
-
-- [x] Neem de User Story die jullie gaan ontwerpen over in de hoek van een A3 papier
-- [x] Bedenk en schets een Wireflow met alle states van de UI-Stack die je wilt tonen
-- [x] Schrijf onder elk scherm/state wat een gebruiker doet en wat de interface moet laten zien
-- [ ] Maak dan een breakdown-schets van de techniek die je nodig hebt, overleg welke HTML, CSS en JS er nodig is
-- [ ] Welk HTML heb je nodig? Waar komt de HTMl voor de UI-Stack states?
-- [ ] Welke CSS heb je nodig voor de vormgeving van de states?
-- [ ] Welke JS heb je nodig voor het laden en versturen van data en het tonen van de states? Welke code heb je nodig voor de UI-Stack states?
 
 ## UI-stack 
 
@@ -77,17 +62,6 @@ _Tessa en Michelle hebben de schets uitgewerkt in Figma._
 
 _Breakdown gemaakt van de verschillende states van de UI stack in ons ontwerp_
 
-#
-
-**Deze deeltaak hoort bij het gedragscriterium:**
-
-P: Je schetst om gedachten en processen te verkennen en abstracte begrippen over te brengen
-
-**Deze opdracht is done als:**
-
-- [x] Er is een Wireflow getekend waarin de verschillende states van de UI-Stack zijn uitgewerkt
-- [x] Er is een Breakdown-schets met de techniek die nodig is voor het tonen van de states
-- [x] De Wireflow en Breakddown-schets zijn gedocumenteerd in de wiki van de leertaak
 
 **Materiaal ontwerpfase UI-stack** 
 * [Wireframing User Flow with Wireflows](https://balsamiq.com/learn/articles/wireflows/)
