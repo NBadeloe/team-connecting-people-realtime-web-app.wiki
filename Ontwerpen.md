@@ -1,5 +1,6 @@
 # Ontwerpen
 In de ontwerpfase hebben we ontwerpbeslissingen gemaakt en onderzoek gedaan naar hoe we ons ontwerp kunnen bouwen. 
+
 **Nandita:**
 
 Dit is mijn design voor de empty state/ instructie. Om te voorkomen dat de gebruiker niet weeet wat de icons doen heb ik er voor gekozen om de icons en hun functies uit te leggen. Het design is voor nu nog een pop up maar kan ook als basis zodat de empty state en insructie gecombineerd worden.
